@@ -1,0 +1,63 @@
+body{
+    background-color: lightslategray;
+    margin: 20px;
+}
+
+/* div{
+} */
+
+h1{
+    background-color: aliceblue;
+    font-family: 'Times New Roman', Times, serif;
+    color: darkslategray;
+}
+
+nav{
+    background-color: lightslategray;
+}
+
+footer{
+    background-color: lightslategray;
+}
+
+p{
+    color: navy;
+}
+.center-img {
+  display: block;
+  margin: auto;
+}
+
+.img-container img {
+height: 400px;
+  display: block;
+  margin: 0 auto;
+}
+
+.carousel-container {
+    max-width: 1200px;    /* medium width */
+    margin: 20px auto;   /* center horizontally */
+}
+
+.round-image {
+    border-radius: 12px;
+}
+
+
+
+
+
+.carousel-wrapper {
+    max-width: 800px;      /* medium width */
+    margin: 40px auto;     /* center horizontally */
+}
+
+.carousel-wrapper img {
+    height: 400px;         
+    object-fit: cover;   
+    border-radius: 10px; 
+}
+
+#div1{
+    background-color: lightslategray;
+}
